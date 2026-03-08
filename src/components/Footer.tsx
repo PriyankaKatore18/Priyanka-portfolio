@@ -31,7 +31,7 @@ const Footer = () => {
               <Github className="w-5 h-5 text-muted-foreground hover:text-foreground" />
             </a>
             <a
-              href="mailto:priyanka@example.com"
+              href="mailto:priyankakatore819@gmail.com"
               className="p-2 rounded-full hover:bg-secondary transition-colors"
               aria-label="Email"
             >

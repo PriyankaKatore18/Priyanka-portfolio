@@ -14,8 +14,8 @@ const Contact = () => {
     {
       icon: Phone,
       label: "Phone",
-      value: "+91 98765 43210",
-      href: "tel:+919876543210",
+      value: "+91 93226 56602",
+      href: "tel:+919322656602",
     },
     {
       icon: MapPin,
