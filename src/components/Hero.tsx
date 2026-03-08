@@ -55,7 +55,7 @@ const Hero = () => {
               <Github className="w-6 h-6 text-foreground" />
             </a>
             <a
-              href="mailto:priyanka@example.com"
+              href="mailto:priyankakatore819@gmail.com"
               className="p-3 rounded-full bg-card card-shadow hover:card-shadow-hover hover:-translate-y-1 transition-all duration-300"
             >
               <Mail className="w-6 h-6 text-accent" />
