@@ -47,7 +47,7 @@ const Hero = () => {
               <Linkedin className="w-6 h-6 text-primary" />
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/PriyankaKatore18"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-card card-shadow hover:card-shadow-hover hover:-translate-y-1 transition-all duration-300"
