@@ -22,7 +22,7 @@ const Footer = () => {
               <Linkedin className="w-5 h-5 text-muted-foreground hover:text-primary" />
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/PriyankaKatore18"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-full hover:bg-secondary transition-colors"
