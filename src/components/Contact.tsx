@@ -8,8 +8,8 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "priyanka.katore@example.com",
-      href: "mailto:priyanka.katore@example.com",
+      value: "priyankakatore819@gmail.com",
+      href: "mailto:priyankakatore819@gmail.com",
     },
     {
       icon: Phone,
