@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone, Send } from "lucide-react";
+import { Linkedin, Mail, MapPin, Phone, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -20,8 +20,14 @@ const Contact = () => {
     {
       icon: MapPin,
       label: "Location",
-      value: "India",
+      value: "Pune, India",
       href: null,
+    },
+    {
+      icon: Linkedin,
+      label: "LinkedIn",
+      value: "linkedin.com/in/priyanka-katore-663a0322a",
+      href: "https://linkedin.com/in/priyanka-katore-663a0322a",
     },
   ];
 
@@ -33,7 +39,7 @@ const Contact = () => {
             Get In <span className="gradient-text">Touch</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Have a project in mind? Let's work together!
+            Open to backend development roles, internships, and project collaborations
           </p>
         </div>
 
@@ -44,8 +50,9 @@ const Contact = () => {
                 Let's Connect
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                I'm always open to discussing new projects, creative ideas, or 
-                opportunities to be part of your vision. Feel free to reach out!
+                If you are looking for a backend-focused Java developer who can work
+                across APIs, databases, microservices, and delivery workflows, feel
+                free to reach out.
               </p>
             </div>
 
@@ -89,18 +96,18 @@ const Contact = () => {
             </div>
             <div>
               <label className="block text-sm font-medium mb-2">Subject</label>
-              <Input placeholder="How can I help you?" className="bg-background" />
+              <Input placeholder="Role, project, or collaboration" className="bg-background" />
             </div>
             <div>
               <label className="block text-sm font-medium mb-2">Message</label>
               <Textarea
-                placeholder="Tell me about your project..."
+                placeholder="Tell me about the opportunity or project..."
                 className="bg-background min-h-[150px]"
               />
             </div>
             <Button size="lg" className="w-full gradient-bg border-0">
               <Send className="w-5 h-5 mr-2" />
-              Send Message
+              Start Conversation
             </Button>
           </form>
         </div>

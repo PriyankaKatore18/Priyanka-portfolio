@@ -8,6 +8,8 @@ const Navbar = () => {
   const navLinks = [
     { label: "About", href: "#about" },
     { label: "Skills", href: "#skills" },
+    { label: "Experience", href: "#experience" },
+    { label: "Education", href: "#education" },
     { label: "Projects", href: "#projects" },
     { label: "Contact", href: "#contact" },
   ];
@@ -31,7 +33,11 @@ const Navbar = () => {
                 {link.label}
               </a>
             ))}
-            <Button className="gradient-bg border-0">Hire Me</Button>
+            <Button asChild className="gradient-bg border-0">
+              <a href="/Priyanka_Katore_Resume.pdf" download="Priyanka_Katore_Resume.pdf">
+                Resume
+              </a>
+            </Button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -58,7 +64,15 @@ const Navbar = () => {
                   {link.label}
                 </a>
               ))}
-              <Button className="gradient-bg border-0 w-full mt-2">Hire Me</Button>
+              <Button asChild className="gradient-bg border-0 w-full mt-2">
+                <a
+                  href="/Priyanka_Katore_Resume.pdf"
+                  download="Priyanka_Katore_Resume.pdf"
+                  onClick={() => setIsOpen(false)}
+                >
+                  Resume
+                </a>
+              </Button>
             </div>
           </div>
         )}

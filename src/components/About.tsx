@@ -1,26 +1,26 @@
-import { Code, Lightbulb, Users, Zap } from "lucide-react";
+import { Code, Database, GitBranch, Zap } from "lucide-react";
 
 const About = () => {
   const highlights = [
     {
       icon: Code,
-      title: "Clean Code",
-      description: "Writing maintainable, scalable, and efficient code",
+      title: "Backend Development",
+      description: "Building reliable Java and Spring Boot services with clean, maintainable architecture.",
     },
     {
-      icon: Lightbulb,
-      title: "Problem Solver",
-      description: "Finding creative solutions to complex challenges",
+      icon: Database,
+      title: "Data Integration",
+      description: "Working confidently with MongoDB, MySQL, and data-heavy backend workflows.",
     },
     {
-      icon: Users,
-      title: "Team Player",
-      description: "Collaborating effectively with cross-functional teams",
+      icon: GitBranch,
+      title: "API Delivery",
+      description: "Designing REST APIs and validating them with Postman, Swagger, and structured testing.",
     },
     {
       icon: Zap,
-      title: "Fast Learner",
-      description: "Quickly adapting to new technologies and frameworks",
+      title: "Performance Mindset",
+      description: "Focused on scalable services, microservice patterns, and solving real-world business problems.",
     },
   ];
 
@@ -32,25 +32,25 @@ const About = () => {
             About <span className="gradient-text">Me</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            A passionate developer dedicated to creating impactful software solutions
+            Backend-focused developer with hands-on project and internship experience
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <p className="text-lg leading-relaxed text-muted-foreground">
-              I'm a software developer with a strong foundation in building modern 
-              web applications. My journey in tech has been driven by curiosity and 
-              a desire to create meaningful digital experiences.
+              I&apos;m a backend-focused Java Developer with hands-on experience in
+              Core Java, Spring Boot, REST API development, and MongoDB. I enjoy
+              building systems that stay maintainable as they grow in complexity.
             </p>
             <p className="text-lg leading-relaxed text-muted-foreground">
-              With expertise in full-stack development, I enjoy working on projects 
-              that challenge me to learn and grow. I believe in writing clean, 
-              efficient code that not only works but is also maintainable.
+              My work centers on scalable backend services, microservice-oriented
+              application design, and integrating relational and NoSQL databases
+              into practical business workflows.
             </p>
             <p className="text-lg leading-relaxed text-muted-foreground">
-              When I'm not coding, you'll find me exploring new technologies, 
-              contributing to open-source projects, or mentoring aspiring developers.
+              I use Git, Postman, Swagger, and API testing tools to support reliable
+              development, smooth collaboration, and deployment-ready delivery.
             </p>
           </div>
 

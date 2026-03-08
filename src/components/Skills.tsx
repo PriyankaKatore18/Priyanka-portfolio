@@ -1,16 +1,20 @@
 const Skills = () => {
   const skillCategories = [
     {
-      title: "Frontend",
-      skills: ["React", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
+      title: "Programming",
+      skills: ["Java", "SQL", "OOP", "JDBC"],
     },
     {
       title: "Backend",
-      skills: ["Node.js", "Python", "Java", "SQL", "REST APIs", "GraphQL"],
+      skills: ["Spring Boot", "REST APIs", "Microservices", "API Development"],
     },
     {
-      title: "Tools & Others",
-      skills: ["Git", "Docker", "AWS", "MongoDB", "PostgreSQL", "Figma"],
+      title: "Databases & Tools",
+      skills: ["MongoDB", "MySQL", "Git", "Postman", "Swagger", "Maven"],
+    },
+    {
+      title: "Web & Delivery",
+      skills: ["HTML", "CSS", "JSP", "Servlets", "SDLC"],
     },
   ];
 
@@ -19,14 +23,14 @@ const Skills = () => {
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold font-display mb-4">
-            Skills & <span className="gradient-text">Technologies</span>
+            Technical <span className="gradient-text">Skills</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Technologies I work with to bring ideas to life
+            Tools and technologies I use to design, build, test, and deliver backend systems
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
           {skillCategories.map((category, categoryIndex) => (
             <div
               key={category.title}
