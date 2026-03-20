@@ -2,19 +2,19 @@ const Skills = () => {
   const skillCategories = [
     {
       title: "Programming",
-      skills: ["Java", "SQL", "OOP", "JDBC"],
+      skills: ["JavaScript", "Java", "SQL", "OOP"],
+    },
+    {
+      title: "Frontend",
+      skills: ["React", "Next.js", "HTML", "CSS", "Tailwind CSS"],
     },
     {
       title: "Backend",
-      skills: ["Spring Boot", "REST APIs", "Microservices", "API Development"],
+      skills: ["Node.js", "Spring Boot", "REST APIs", "Microservices", "API Development"],
     },
     {
       title: "Databases & Tools",
-      skills: ["MongoDB", "MySQL", "Git", "Postman", "Swagger", "Maven"],
-    },
-    {
-      title: "Web & Delivery",
-      skills: ["HTML", "CSS", "JSP", "Servlets", "SDLC"],
+      skills: ["MongoDB", "MySQL", "Git", "Postman", "Swagger", "Vite"],
     },
   ];
 
@@ -26,7 +26,7 @@ const Skills = () => {
             Technical <span className="gradient-text">Skills</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Tools and technologies I use to design, build, test, and deliver backend systems
+            Tools and technologies I use to design, build, test, and launch modern websites and web applications
           </p>
         </div>
 

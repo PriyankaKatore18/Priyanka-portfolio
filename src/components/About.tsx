@@ -4,23 +4,23 @@ const About = () => {
   const highlights = [
     {
       icon: Code,
-      title: "Backend Development",
-      description: "Building reliable Java and Spring Boot services with clean, maintainable architecture.",
+      title: "Frontend Development",
+      description: "Building responsive, user-friendly interfaces with React, Next.js, HTML, and CSS.",
     },
     {
       icon: Database,
-      title: "Data Integration",
-      description: "Working confidently with MongoDB, MySQL, and data-heavy backend workflows.",
+      title: "Backend Integration",
+      description: "Creating practical server-side solutions with Node.js, Java, Spring Boot, MongoDB, and MySQL.",
     },
     {
       icon: GitBranch,
-      title: "API Delivery",
-      description: "Designing REST APIs and validating them with Postman, Swagger, and structured testing.",
+      title: "Freelance Delivery",
+      description: "Turning business requirements into polished live websites across multiple industries and use cases.",
     },
     {
       icon: Zap,
       title: "Performance Mindset",
-      description: "Focused on scalable services, microservice patterns, and solving real-world business problems.",
+      description: "Focused on clean code, smooth user experiences, SEO-friendly pages, and reliable deployments.",
     },
   ];
 
@@ -32,25 +32,28 @@ const About = () => {
             About <span className="gradient-text">Me</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Backend-focused developer with hands-on project and internship experience
+            Freelance web developer building modern business websites and full-stack web experiences
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <p className="text-lg leading-relaxed text-muted-foreground">
-              I&apos;m a backend-focused Java Developer with hands-on experience in
-              Core Java, Spring Boot, REST API development, and MongoDB. I enjoy
-              building systems that stay maintainable as they grow in complexity.
+              I&apos;m a freelance web developer with hands-on experience building
+              websites and web applications using React, Next.js, Node.js, Java,
+              Spring Boot, and MongoDB. I enjoy creating solutions that look
+              polished on the frontend and stay maintainable behind the scenes.
             </p>
             <p className="text-lg leading-relaxed text-muted-foreground">
-              My work centers on scalable backend services, microservice-oriented
-              application design, and integrating relational and NoSQL databases
-              into practical business workflows.
+              My recent client work includes business websites for construction,
+              solar energy, hospitality, finance, digital growth, and media
+              brands, with a focus on fast performance, clear messaging, and
+              conversion-friendly layouts.
             </p>
             <p className="text-lg leading-relaxed text-muted-foreground">
-              I use Git, Postman, Swagger, and API testing tools to support reliable
-              development, smooth collaboration, and deployment-ready delivery.
+              I use Git, Postman, Swagger, and modern deployment workflows to
+              support reliable delivery from design handoff to launch, whether
+              the project needs a marketing site, a custom backend, or both.
             </p>
           </div>
 

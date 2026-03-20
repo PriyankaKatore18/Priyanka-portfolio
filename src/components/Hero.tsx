@@ -11,7 +11,7 @@ const Hero = () => {
         <div className="animate-fade-in">
           <div className="mb-6 inline-block">
             <span className="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">
-              Backend-focused Java Developer
+              Freelance Web Developer
             </span>
           </div>
 
@@ -21,9 +21,9 @@ const Hero = () => {
           </h1>
 
           <p className="text-xl md:text-2xl text-muted-foreground mb-6 max-w-3xl mx-auto leading-relaxed">
-            I build scalable backend systems with Java, Spring Boot, REST APIs,
-            and MongoDB, with hands-on experience in microservices, API testing,
-            and deployment-ready development.
+            I build modern websites and scalable web applications as a freelance
+            developer, working with React, Node.js, Next.js, Java, and MongoDB
+            to deliver fast, reliable digital experiences for businesses.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 mb-10 text-sm text-muted-foreground">
@@ -32,10 +32,10 @@ const Hero = () => {
               Pune, India
             </span>
             <span className="px-4 py-2 rounded-full bg-card card-shadow">
-              Java, Spring Boot, MongoDB
+              React, Node.js, Next.js
             </span>
             <span className="px-4 py-2 rounded-full bg-card card-shadow">
-              Open to backend opportunities
+              Open to freelance and full-time opportunities
             </span>
           </div>
 
