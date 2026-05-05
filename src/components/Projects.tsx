@@ -25,22 +25,6 @@ const Projects = () => {
 
   const clientProjects = [
     {
-      title: "Impact Infraheights Pvt. Ltd.",
-      category: "Construction Website",
-      description:
-        "Live company website for a construction brand focused on infrastructure services and long-term build quality.",
-      url: "https://www.impactinfraindia.com/",
-      domain: "impactinfraindia.com",
-    },
-    {
-      title: "Shri Swami Samarth Constructions & Developers",
-      category: "Construction Website",
-      description:
-        "Business website presenting residential and commercial construction services with a strong trust-first brand presence.",
-      url: "https://shriswamisamarthconstruction.com/",
-      domain: "shriswamisamarthconstruction.com",
-    },
-    {
       title: "Sanvi Green Energy",
       category: "Solar Energy Website",
       description:
@@ -71,14 +55,6 @@ const Projects = () => {
         "Financial services website built to communicate trust, credibility, and easy access to cooperative credit information.",
       url: "https://jagruticredit.com/",
       domain: "jagruticredit.com",
-    },
-    {
-      title: "Namaste Bharat",
-      category: "Business Discovery Platform",
-      description:
-        "Business discovery platform helping users quickly find trusted businesses through a simple, search-friendly experience.",
-      url: "https://www.namastebharat24.com/",
-      domain: "namastebharat24.com",
     },
   ];
 
@@ -155,7 +131,7 @@ const Projects = () => {
                 Websites I&apos;ve Delivered for Clients
               </h3>
               <p className="text-muted-foreground text-lg max-w-3xl">
-                A selection of live websites built for brands in construction, energy, finance, hospitality, media, and digital services.
+                A selection of live websites built for brands in energy, finance, hospitality, and digital services.
               </p>
             </div>
           </div>
