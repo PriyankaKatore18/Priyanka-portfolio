@@ -2,19 +2,46 @@ const Skills = () => {
   const skillCategories = [
     {
       title: "Programming",
-      skills: ["JavaScript", "Java", "SQL", "OOP"],
+      skills: ["Java", "Core Java", "JavaScript", "SQL", "OOP"],
     },
     {
       title: "Frontend",
-      skills: ["React", "Next.js", "HTML", "CSS", "Tailwind CSS"],
+      skills: [
+        "React",
+        "Next.js",
+        "HTML",
+        "CSS",
+        "JSP",
+        "jQuery",
+        "Bootstrap",
+        "Tailwind CSS",
+      ],
     },
     {
-      title: "Backend",
-      skills: ["Node.js", "Spring Boot", "REST APIs", "Microservices", "API Development"],
+      title: "Backend & Frameworks",
+      skills: [
+        "Spring Boot",
+        "Spring MVC",
+        "Hibernate",
+        "Spring Security",
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "Microservices",
+        "API Development",
+      ],
     },
     {
-      title: "Databases & Tools",
-      skills: ["MongoDB", "MySQL", "Git", "Postman", "Swagger", "Vite"],
+      title: "Databases",
+      skills: ["MongoDB", "MySQL", "NoSQL"],
+    },
+    {
+      title: "Testing & API Tools",
+      skills: ["JUnit", "Mockito", "Postman", "Swagger", "Git", "GitHub", "Vite"],
+    },
+    {
+      title: "Cloud & DevOps",
+      skills: ["AWS", "AWS EC2", "AWS S3", "Docker", "Jenkins", "Apache Tomcat"],
     },
   ];
 
@@ -30,7 +57,7 @@ const Skills = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
           {skillCategories.map((category, categoryIndex) => (
             <div
               key={category.title}

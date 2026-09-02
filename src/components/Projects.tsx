@@ -34,44 +34,52 @@ const Projects = () => {
 
   const clientProjects: ClientProject[] = [
     {
-      title: "Eagle Leap Publication",
-      category: "Ongoing Publishing Platform",
+      title: "Eagle Leap Book Publication",
+      category: "Ongoing Publishing Website",
       description:
         "A premium multi-page publishing website in progress, focused on book publishing, paper submissions, printing services, journal highlights, and admin-managed content flows.",
       domain: "Currently in development",
       status: "Ongoing",
     },
     {
-      title: "Sanvi Green Energy",
-      category: "Solar Energy Website",
+      title: "Paranjape Tours",
+      category: "Heritage Travel Website",
       description:
-        "Clean-energy company website built to showcase rooftop solar services and customer-focused green energy solutions.",
-      url: "https://sanvigreenenergy.com/",
-      domain: "sanvigreenenergy.com",
+        "Travel website built around heritage storytelling tours, curated journeys, trip discovery, and customer enquiries.",
+      url: "https://www.paranjapetours.com/",
+      domain: "paranjapetours.com",
     },
     {
-      title: "Webakoof",
-      category: "Agency Website",
+      title: "Dosti Tours & Travels",
+      category: "Travel Website",
       description:
-        "Revenue-focused agency website designed around web growth messaging, lead generation, and service credibility.",
-      url: "https://webakoof.com/",
-      domain: "webakoof.com",
+        "Tour and travel website focused on group tours, spiritual yatras, family holidays, and enquiry-led package discovery.",
+      url: "https://dostitour.com/",
+      domain: "dostitour.com",
     },
     {
-      title: "The Vishwa Banquets & Lawns",
-      category: "Hospitality Website",
+      title: "Kay Pahije",
+      category: "Business Directory Platform",
       description:
-        "Event venue website highlighting banquet offerings, special occasions, and booking-ready presentation for visitors.",
-      url: "https://thevishwabanquets.com/",
-      domain: "thevishwabanquets.com",
+        "Responsive directory platform for discovering local businesses, products, and services with listing and engagement flows.",
+      url: "https://kaypahije.com/",
+      domain: "kaypahije.com",
     },
     {
-      title: "Jagruti Cooperative Credit Society Ltd.",
-      category: "Finance Website",
+      title: "Gurukul Science Classes",
+      category: "Education Website",
       description:
-        "Financial services website built to communicate trust, credibility, and easy access to cooperative credit information.",
-      url: "https://jagruticredit.com/",
-      domain: "jagruticredit.com",
+        "Coaching institute website for IIT-JEE, NEET, and MH-CET preparation with course-focused content and student inquiry paths.",
+      url: "https://gurukulclass.org/",
+      domain: "gurukulclass.org",
+    },
+    {
+      title: "Utkarsh Organic Farm",
+      category: "Organic Products Website",
+      description:
+        "Product-focused website presenting dehydrated vegetables, organic powders, and bulk order information for buyers.",
+      url: "https://utkarshorganicfarm.com/",
+      domain: "utkarshorganicfarm.com",
     },
   ];
 
@@ -83,7 +91,7 @@ const Projects = () => {
             Featured <span className="gradient-text">Work</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Selected product work and live client websites across web development, business branding, and backend systems
+            Selected product work and live websites across travel, education, directories, publishing, organic products, and backend systems
           </p>
         </div>
 
@@ -145,10 +153,10 @@ const Projects = () => {
                 Client Projects
               </span>
               <h3 className="text-3xl font-display font-semibold mb-2">
-                Client Websites I&apos;ve Built and Continue to Build
+                Websites and Platforms I&apos;ve Built and Continue to Build
               </h3>
               <p className="text-muted-foreground text-lg max-w-3xl">
-                A selection of launched and in-progress websites built for brands in publishing, energy, finance, hospitality, and digital services.
+                A focused collection of launched and in-progress work, including travel brands, education, local business discovery, publishing, organic products, and full-stack systems.
               </p>
             </div>
           </div>
